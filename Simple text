@@ -1,0 +1,7 @@
+#include <iostream>
+
+int main()
+{
+    std::cout << "Hello, world! Thanks for checking this out. Be sure to follow along on my coding journey!" ;
+    return 0;
+}
